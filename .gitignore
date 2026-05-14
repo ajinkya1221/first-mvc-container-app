@@ -1,0 +1,37 @@
+## Build and Output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+## IDE and Tools
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Secrets and Configuration
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+.env
+
+## Package Manager and Dependencies
+.nuget/
+packages/
+node_modules/
+
+## Operating System Files
+.DS_Store
+Thumbs.db
